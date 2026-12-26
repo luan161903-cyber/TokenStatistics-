@@ -1,0 +1,29 @@
+# macOS & ExFAT metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Build artifacts
+build/
+.build/
+.swiftpm/
+*.app/
+*.dSYM/
+*.dmg
+
+# Personal device sync ledgers & local runtime data
+sync/
+
+# Xcode / Editors
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
